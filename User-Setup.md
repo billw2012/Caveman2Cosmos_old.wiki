@@ -8,4 +8,11 @@ Some options:
 2. Click the green "Clone or Download" button and select "Download ZIP". This will give you a zip file containing the absolute latest version of the mod.
 3. Once you unzip this to your Mods folder you need to run the batch file PackFPKs.bat in the Tools directory to build the art content packs. 
 4. You are good to go.
-### 2. If you want a way to get new changes more iteratively (i.e. update frequently without having to download a whole zip file again) then you will need to setup a git client of some variety. Documentation for doing this in the easiest manner is to be written, although you can follow the [Developer Setup] guide partially or fully to achieve this (it just has a few more steps than are strictly necessary for non-contributors).
+### 2. If you want a way to get new changes more iteratively (i.e. update frequently without having to download a whole zip file again) you can use the git command line client and update script:
+    1. Download and install the git command line client from https://git-scm.com/download/win (leave all settings default)
+    2. Find your Beyond the Sword Mods directory (for steam this is probably at `C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization IV Beyond the Sword\Beyond the Sword\Mods`)
+    3. Right click the Mods directory and select "Git Bash Here"
+    4. Paste `git clone https://github.com/billw2012/Caveman2Cosmos.git` into the command window that opened and press enter
+    5. Wait for the initial clone to complete, this should create the Caveman2Cosmos directory under the Mods directory and populate it with files
+    6. Run the batch file `Update.bat` in the Tools directory (double click it)  
+To update to latest changes from now on just redo step 6.
