@@ -10,7 +10,7 @@ The process below should take 5 to 10 minutes (not including time downloading st
 >  Once you have changes that you DO want to put into the main repository you can do that by making pull requests, covered below.  
 >  ###  Or Get added as a contributor to the main repository.
 >  If you are a main dev (already contributing via SVN) you can ask to be added as a contributor to the main repository directly, in which case you do not need to make your own fork (this simplifies development workflow for you quite a lot). However a fork can still be useful as a sandbox to play with until you are more confident with git. You can both be a contributor AND have your own fork.
-### 3. Download an install a git client.  
+### 3. Download and install a git client.  
 >There are many to choose from with varying levels of trade off between ease of use and power.  
 >Some I can mention from easiest to most powerful are:  
 >1. GitHub Desktop - https://desktop.github.com/  
