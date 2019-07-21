@@ -16,7 +16,13 @@ It is extremely clean and well integrated with GitHub, it is the easiest to get 
 ![image](https://user-images.githubusercontent.com/1453936/61590766-b07e2c80-abb5-11e9-8711-62681403298c.png)
 2. GitKraken - https://www.gitkraken.com/  
 Also a very clean interface, but showing more information. This one also integrates with GitHub easily. For me this program is the best balance of simplicity and power (not to mention beauty), and the remainder of the tutorial will be based on it (along with GitHub Desktop).  
-![image](https://user-images.githubusercontent.com/1453936/61590889-d6f09780-abb6-11e9-86b5-32d8a935ca61.png)
+Some killer features of GitKraken:  
+    * An undo button! Almost any operation you do can be undone just by clicking the undo button.
+    * A beautiful branch view that shows changes in all branches and how they relate to each other in an intuitive manner.
+    * Drag and drop UI for branch operations and Pull Requests.
+    * Automatic stashing when required, and stashes appear in the branch view so you can visually keep track of them.  
+
+    ![image](https://user-images.githubusercontent.com/1453936/61590889-d6f09780-abb6-11e9-86b5-32d8a935ca61.png)
 3. TortoiseGit - https://tortoisegit.org/download/  
 This is a Windows explorer integration based on TortoiseSVN. Although you might be tempted to use this based on your previous experience of TortoiseSVN I would recommend you try one of the other options here instead (or perhaps as well as; you can use multiple clients without a problem).  
 Git is fundamentally different in nature to SVN, and that is reflected in the design of its bespoke tools (i.e. those that are made specifically for Git rather than to replicate the experience of another version control systems tools). If you do not have experience with git, using this as your first introduction to it will likely make it more painful to learn, not less, as the bespoke tools make Git specific workflows trivial.  
@@ -48,7 +54,7 @@ If you are using GitKraken:
 8. After that you get EULA checkbox. You should definitely totally read the EULA ;) before clicking the checkbox and the I Agree button. Like what sort of person wouldn't do that?
 9. Then they try and sell you stuff, but too bad for them they already made the free version awesome! So click the "Not now, thanks" button. Don't worry it won't ask again.
 
-### 5. Now you should be at the main screen of your chosen git client. Now you want to actually get the repository you forked in step 2.
+### 5. Now you should be at the main screen of your chosen git client. Now we clone the fork of the repository you made in step 2:
 If you are using GitHub Desktop this is trivial, your repositories are already listed on the left:
 1. You should see <your name>/Caveman2Cosmos, select it, then click the blue "Clone <your name>/Caveman2Cosmos" button that appears below.
 2. This opens a dialog where you can change the local path if you want to. The default is under My Documents\GitHub\Caveman2Cosmos.
@@ -68,7 +74,7 @@ Once the clone is finished you have a full copy of the repository on your machin
 
 To easily access the repository folder in GitHub Desktop use the `Repository` menu > `Show in Explorer (Ctrl+Shift+F)`, in GitKraken use the `File` menu >  `Open in File Manager (Alt+O)` (both of these tend to open the Explorer window but not switch to it automatically).
 
-The final step before the repository will run in game is to generate the FPK files:
+### 6. The final step before the repository will run in game is to generate the FPK files:
 1. Run the batch file `Tools\PackFPK.bat`.
 2. It will generate the FPK files, which takes about 30 seconds on an SSD.
 3. If you want to confirm they were properly generated, check that there are a number of C2Cn.FPK (where n is a number from 0) files in the Assets directory. As of writing there are 4 of them.
