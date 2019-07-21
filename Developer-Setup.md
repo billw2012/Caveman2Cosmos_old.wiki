@@ -7,7 +7,7 @@ The process below should take 5 to 10 minutes (not including time downloading st
 This gives you your own full copy of the the repository on GitHub that you can access from anywhere.  
 You can do anything you like with this copy without worrying about effecting anyone else, it is like your own full copy of the SVN server.  
 Once you have changes that you DO want to put into the main repository you can do that by making pull requests, covered below.  
-An alternative to forking is to get added as a contributor to the main repository directly, which is 
+An alternative to forking is to get added as a contributor to the main repository directly.
 ### 3. Download an install a git client.  
 There are many to choose from with varying levels of trade off between ease of use and power.  
 Some I can mention from easiest to most powerful are:  
