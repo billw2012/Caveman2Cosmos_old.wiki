@@ -25,9 +25,9 @@ On the right of the window is a contextual details panel. Currently it is showin
 To update your branch from the main repository you can:
 1. Make sure your branch is active (double click it in the LOCAL list), it should be green if it is active.
 2. Right click on the branch in the remote that you want to update from and select `Fast-forward <your branch> to <main repository>/<branch>`, e.g. `Fast-forward master to Caveman2Cosmos/master`. If `Fast-foward...` isn't available it indicates your branch has commits that aren't in the branch you want to update from. In this case you instead do `Merge Caveman2Cosmos/<branch> into <your branch>` (or `Rebase ...` if you know what you are doing). This is a branch merge where you will need to resolve any conflicts that arise.
-<details><summary>Conflicts</summary>
-Unless you are doing extensive changes conflicts are unlikely. If they do happen you will need to consult with other developers on [the forum](https://forums.civfanatics.com/forums/civ4-caveman-2-cosmos.449/) or [discord](https://discord.gg/YC6muzx).
-</details>
+
+Regarding conflicts, unless you are doing extensive changes conflicts are unlikely. If they do happen you will need to consult with other developers on [the forum](https://forums.civfanatics.com/forums/civ4-caveman-2-cosmos.449/) or [discord](https://discord.gg/YC6muzx).
+
 
 # I want to do something!
 Okay lets do some things!
