@@ -7,7 +7,7 @@ The process below should take 5 to 10 minutes (not including time downloading st
 This gives you your own full copy of the the repository on GitHub that you can access from anywhere.  
 You can do anything you like with this copy without worrying about effecting anyone else, it is like your own full copy of the SVN server.  
 Once you have changes that you DO want to put into the main repository you can do that by making pull requests, covered below.  
-An alternative to forking is to get added as a contributor to the main repository directly.
+NOTE: If you are a main dev (already contributing via SVN) you can ask to be added as a contributor to the main repository directly, in which case you do not need to make your own fork. However a fork can still be useful as a sandbox to play with until you are more confident with git.
 ### 3. Download an install a git client.  
 There are many to choose from with varying levels of trade off between ease of use and power.  
 Some I can mention from easiest to most powerful are:  
@@ -54,16 +54,16 @@ If you are using GitKraken:
 8. After that you get EULA checkbox. You should definitely totally read the EULA ;) before clicking the checkbox and the I Agree button. Like what sort of person wouldn't do that?
 9. Then they try and sell you stuff, but too bad for them they already made the free version awesome! So click the "Not now, thanks" button. Don't worry it won't ask again.
 
-### 5. Now you should be at the main screen of your chosen git client. Next we can clone the fork of the repository you made in step 2:
+### 5. Now you should be at the main screen of your chosen git client. Next we can clone the fork of the repository you made in step 2 (or main repo if you are a contributor):
 If you are using GitHub Desktop this is trivial, your repositories are already listed on the left:
-1. You should see <your name>/Caveman2Cosmos, select it, then click the blue "Clone <your name>/Caveman2Cosmos" button that appears below.
+1. You should see <name>/Caveman2Cosmos, select it, then click the blue "Clone <name>/Caveman2Cosmos" button that appears below.
 2. This opens a dialog where you can change the local path if you want to. The default is under My Documents\GitHub\Caveman2Cosmos.
 3. Click the Clone button and wait for it to do its thing.  
 
 If you are using GitKraken this is also pretty trivial:
 1. On the main screen (on the New Tab page) on the left there should be a button "Clone a repo", click it.
 2. On the dialog you should see GitHub.com listed as the second option in the Clone source list, select it.
-3. Now you should see your repositories listed on the right under your user name, including (assuming you did the fork in step 2) Caveman2Cosmos, select it.
+3. Now you should see your repositories listed on the right under your user name, including Caveman2Cosmos, select it.
 4. Now choose where to clone to (a local directory you want the repository to be): click the blue "Browse" button and select a location. You are selected the *parent* directory under which the repository directory will be added. This means if you select My Documents, the repository will go into My Documents\Caveman2Cosmos. So if you want to clone directly to your Mods folder then just select the Mods folder itself, not a subdirectory.
 5. Once you selected Where to clone to and Respository to clone as above the green "Clone the repo!" button should be enabled, click it!  
 6. You will see a progress bar as it clones the repository to your machine.
