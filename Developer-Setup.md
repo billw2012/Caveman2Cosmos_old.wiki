@@ -82,3 +82,5 @@ The process below should take 5 to 10 minutes (not including time downloading st
 >3. If you want to confirm they were properly generated, check that there are a number of C2Cn.FPK (where n is a number from 0) files in the Assets directory. As of writing there are 4 of them.
 >The mod should now run.
 
+### What next?
+See either [[Introduction to Git (for collaborators)]] if you are registered as a collaborator on the main repository, or [[Introduction to Git]] if you are using a fork.
