@@ -1,4 +1,4 @@
-Note: this is for those who want to contribute, if you just want to get the latest version of the mod then please see [User Setup].
+Note: this is for those who want to contribute, if you just want to get the latest version of the mod then please see [[User Setup]].
 
 The process below should take 5 to 10 minutes (not including time downloading stuff) if you are new to it, less if you are already familiar.
 
