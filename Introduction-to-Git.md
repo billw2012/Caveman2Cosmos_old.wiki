@@ -1,5 +1,5 @@
 This is written as a guide for current developers using SVN who have forked the git repository. It presumes you have completed [[Developer Setup]], and will mostly focus on the GitKraken client.
-If you are a main dev on the project you can ask to be added as a collaborator to the main repository, thus simplifying a lot of the steps in the following guide (particularly about staying up to date with latest and sharing your changes).
+If you are a main dev on the project you can ask to be added as a collaborator to the main repository, thus simplifying a lot of the steps in the following guide (particularly about staying up to date with latest and sharing your changes). See [[Introduction to Git (for collaborators)]] instead of this page.
 
 # I just did the [[Developer Setup]], what am I looking at?!
 Hopefully you are looking at something like this:  
