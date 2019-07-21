@@ -5,6 +5,7 @@ If you are not a registered collaborator on the main repository then you can eit
 Hopefully you are looking at something like this:  
 ![image](https://user-images.githubusercontent.com/1453936/61592764-57bb8d80-abcf-11e9-93c5-8cecdcc39f2d.png)  
 
+For the full doumentation of GitKraken you can [see here](https://support.gitkraken.com/start-here/interface//). What I am attempting here is a minimal set of information to help you start working.
 At the top of the window you can see tabs for each repository you currently have open. In this case it is just the one we care about.
 Below the tabs you can see drop downs for changing repository and branch, followed but buttons for a few of the most commonly used git operations.
 On the left panel you can see details about your repository:
