@@ -58,7 +58,7 @@ The process below should take 5 to 10 minutes (not including time downloading st
 
 ### 5. Now you should be at the main screen of your chosen git client. Next we can clone the fork of the repository you made in step 2 (or main repo if you are a contributor):
 >If you are using GitHub Desktop this is trivial, your repositories are already listed on the left:
->1. You should see <name>/Caveman2Cosmos, select it, then click the blue "Clone <name>/Caveman2Cosmos" button that appears below.
+>1. You should see (name)/Caveman2Cosmos, select it, then click the blue "Clone (name)/Caveman2Cosmos" button that appears below.
 >2. This opens a dialog where you can change the local path if you want to. The default is under My Documents\GitHub\Caveman2Cosmos.
 >3. Click the Clone button and wait for it to do its thing.  
 >
