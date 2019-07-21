@@ -54,7 +54,7 @@ If you are using GitKraken:
 8. After that you get EULA checkbox. You should definitely totally read the EULA ;) before clicking the checkbox and the I Agree button. Like what sort of person wouldn't do that?
 9. Then they try and sell you stuff, but too bad for them they already made the free version awesome! So click the "Not now, thanks" button. Don't worry it won't ask again.
 
-### 5. Now you should be at the main screen of your chosen git client. Now we clone the fork of the repository you made in step 2:
+### 5. Now you should be at the main screen of your chosen git client. Next we can clone the fork of the repository you made in step 2:
 If you are using GitHub Desktop this is trivial, your repositories are already listed on the left:
 1. You should see <your name>/Caveman2Cosmos, select it, then click the blue "Clone <your name>/Caveman2Cosmos" button that appears below.
 2. This opens a dialog where you can change the local path if you want to. The default is under My Documents\GitHub\Caveman2Cosmos.
