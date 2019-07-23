@@ -7,7 +7,7 @@ Hopefully you are looking at something like this:
 
 >For the full documentation of GitKraken you can [see here](https://support.gitkraken.com/start-here/interface//). What I am attempting here is a minimal set of information to help you start working.  
 
-# Quick Start for SVN users
+# Quick Start
 
 ### Running the mod
 If you put the repository in your `Mods` folder: just run the appropriate Launch batch file in the `Caveman2Cosmos` directory. If you put it somewhere else then copy it to the `Mods` folder and then run the batch file.
