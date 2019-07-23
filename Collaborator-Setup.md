@@ -1,6 +1,6 @@
 ## Who is this for?
 It is for collaborators. This includes anyone with current SVN write access.
-If you want to contribute you can either ask for collaborator status via the [forums](https://forums.civfanatics.com/forums/civ4-caveman-2-cosmos.449//) or [discord](https://discord.gg/YC6muzx) then follow this guide, or follow the [[Contributor Guide]].
+If you want to contribute you can either ask for collaborator status via the [forums](https://forums.civfanatics.com/forums/civ4-caveman-2-cosmos.449//) or [discord](https://discord.gg/YC6muzx) then follow this guide, or follow the [[Contributor Guide]] instead.
 
 If you just want to get the latest version of the mod without contributing then please see [[User Setup]].
 
