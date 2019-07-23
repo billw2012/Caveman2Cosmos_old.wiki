@@ -17,7 +17,7 @@ A quick summary of the steps for people already familiar with git:
 The process below should take 5 to 10 minutes (not including time downloading stuff) if you are new to it, less if you are already familiar.
 
 ### 1. Create a GitHub account if you don't have one already: https://github.com/join
-### 2. Get added as a contributor to the main repository. 
+### 2. Get added as a collaborator to the main repository. 
 > Post your GitHub username (not password obviously!) on the [forums](https://forums.civfanatics.com/forums/civ4-caveman-2-cosmos.449//) or the [discord #dev-talk](https://discord.gg/YC6muzx) channel (@billw for a quicker response).
 ### 3. Download and install GitKraken.
 > This is the recommended client for collaborators, as it provides a good combination of ease of use and power. It has direct GitHub integration so setup is simple to do. If you want to use another client that is fine, but the guide will not cover it! The [[Contributor Guide]] covers GitHub Desktop so you can find more information about that client there.
