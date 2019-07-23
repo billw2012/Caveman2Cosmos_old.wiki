@@ -24,11 +24,11 @@ If you put the repository in your `Mods` folder: just run the appropriate Launch
 ### Editing files
 > Just edit them, changes will be detected automatically.  
 > ![image](https://user-images.githubusercontent.com/1453936/61743487-51731000-ad8d-11e9-9ff2-8e70dcdb136f.png)  
-
-### Committing changes
+>
+> ### Committing changes
 > ![commit](https://user-images.githubusercontent.com/1453936/61746327-533fd200-ad93-11e9-8f2c-4910fb228e5b.gif)
-
-#### Before you can Push your changes to the main repository you must Commit them locally.
+>
+> #### Before you can Push your changes to the main repository you must Commit them locally.
 > 1. Stage the changes you want to commit  
 > 2. Add a commit message  
 > 3. Click the green `Commit changes...` button  
