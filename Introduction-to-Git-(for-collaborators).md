@@ -33,9 +33,9 @@ If you put the repository in your `Mods` folder: just run the appropriate Launch
 > 2. Add a commit message  
 > 3. Click the green `Commit changes...` button  
 > Your changes are now committed to your local repository.
-
-#### Pushing changes
-> Once they are committed you can click the `Push` button.
+>
+> #### Pushing changes
+> Once they are committed you can click the `Push` button to send them to the main repository.
 
 # Detailed instructions
 At the top of the window you can see tabs for each repository you currently have open. In this case it is just the one we care about.  
