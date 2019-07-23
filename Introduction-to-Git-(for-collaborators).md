@@ -2,8 +2,8 @@ This is written as a guide for current developers using SVN who are registered o
 If you are not a registered collaborator on the main repository then you can either request to be one or work on a fork instead (see [[Collaborator Setup]]). See [[Introduction to Git]] page instead of this one if you are a contributor working with a fork.
 
 # I just did the [[Collaborator Setup]], what am I looking at?!
-Hopefully you are looking at something like this:  
-![image](https://user-images.githubusercontent.com/1453936/61592764-57bb8d80-abcf-11e9-93c5-8cecdcc39f2d.png)  
+Hopefully you are looking at something like this:
+> ![image](https://user-images.githubusercontent.com/1453936/61749787-8dad6d00-ad9b-11e9-8465-4e38624419c2.png)
 
 >For the full documentation of GitKraken you can [see here](https://support.gitkraken.com/start-here/interface//). What I am attempting here is a minimal set of information to help you start working.  
 
