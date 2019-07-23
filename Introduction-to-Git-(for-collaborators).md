@@ -1,4 +1,4 @@
-This is written as a guide for current developers using SVN who are registered on the main git repository as collaborators. It presumes you have completed [[Developer Setup]], and will mostly focus on the GitKraken client.
+This is written as a guide for current developers using SVN who are registered on the main git repository as collaborators. It presumes you have completed [[Developer Setup]], and will focus on the GitKraken client.
 If you are not a registered collaborator on the main repository then you can either request to be one or work on a fork instead (see [[Collaborator Setup]]). See [[Introduction to Git]] page instead of this one if you are a contributor working with a fork.
 
 # I just did the [[Collaborator Setup]], what am I looking at?!
@@ -7,9 +7,35 @@ Hopefully you are looking at something like this:
 
 >For the full documentation of GitKraken you can [see here](https://support.gitkraken.com/start-here/interface//). What I am attempting here is a minimal set of information to help you start working.  
 
-# Quick Start
+# Quick Start for SVN users
 
-WIP on the quick start
+### Running the mod
+If you put the repository in your Mods folder: just run the appropriate Launch batch file in the Caveman2Cosmos. If you put it somewhere else then copy it to the Mods folder and then run the batch file.
+
+### Branches? Which one?
+> For normal tweaks etc. use dev-main. For longer tasks make a new branch (see below for details).  
+> ![image](https://user-images.githubusercontent.com/1453936/61743376-0f49ce80-ad8d-11e9-80b8-9ff350265967.png)
+
+### Updating to latest
+> Clicking the `Pull` button will update whatever branch you are in.  
+> ![pull](https://user-images.githubusercontent.com/1453936/61748149-78ceda80-ad97-11e9-8ed8-9d188abf91ad.gif)  
+
+
+### Editing files
+> Just edit them, changes will be detected automatically.  
+> ![image](https://user-images.githubusercontent.com/1453936/61743487-51731000-ad8d-11e9-9ff2-8e70dcdb136f.png)  
+
+### Committing changes
+> ![commit](https://user-images.githubusercontent.com/1453936/61746327-533fd200-ad93-11e9-8f2c-4910fb228e5b.gif)
+
+#### Before you can Push your changes to the main repository you must Commit them locally.
+> 1. Stage the changes you want to commit  
+> 2. Add a commit message  
+> 3. Click the green `Commit changes...` button  
+> Your changes are now committed to your local repository.
+
+#### Pushing changes
+> Once they are committed you can click the `Push` button.
 
 # Detailed instructions
 At the top of the window you can see tabs for each repository you currently have open. In this case it is just the one we care about.  
@@ -44,6 +70,8 @@ Okay lets do some things!
 Yep! Git is all about those branches. You are never working in master (trunk) unless you are a repository collaborator/owner integrating other peoples pull requests (we will get to that later).
 So before you start working on something new you should make a branch for it. Luckily it is trivial and instant. There is no cost to making branches with respect to space or time in Git.
 
+![branch](https://user-images.githubusercontent.com/1453936/61748520-512c4200-ad98-11e9-96d3-12375d4e9ebb.gif)  
+
 In GitKraken making a branch can be done by clicking the Branch button on the toolbar, or right clicking on an existing branch and selecting `Create branch here`. You can then type in a name (the usual form is lowercase-with-hyphens), hit enter and you have a branch. GitKraken will automatically switch you to it, keeping your uncommitted changes (which means you can make a branch for changes you already made).
 
 <details><summary>More about your new branch</summary>
@@ -74,7 +102,7 @@ You can now click on files in the `Unstaged Files` list and see a diff view of y
 
 Once your `Staged Files` list contains the changes you want to commit you can type in a summary and optional description of your changes in the `Commit Message` area at the bottom right, and click the green `Commit changes to ...` button.
 
-Now your changes are safely committed into your current *local* branch, and should show up in the commit list in the middle of the window. You can do this multiple times, without needing to push these changes to a remote repository (e.g. your repository on GitHub). 
+Now your changes are safely committed into your current *local* branch, and should show up in the commit list in the middle of the window. You can do this multiple times, without needing to push these changes to a remote repository (e.g. the main repository on GitHub). 
 
 ### Pushing changes to GitHub
 When you want to share all your locally committed changes with other people you need to push them to a location other people can access them. As you are a collaborator, this just means pushing your branch back to the main repository:
@@ -94,6 +122,9 @@ Normally if a sub group wish to regularly share updates in an on going manner wi
 </details>
 
 #### Creating a pull request:
+
+![pullrequest](https://user-images.githubusercontent.com/1453936/61749107-d7955380-ad99-11e9-8af0-5ee71c41f5ee.gif)  
+
 1. Right click a local source branch for the PR and select the `Start a pull request to Caveman2Cosmos from Caveman2Cosmos/(branch)` or `Push (branch) and start a pull request` option, this will bring up the `Create Pull Request` dialog.
 3. Make sure the `From` and `To` sections are correct. `From` should be `billw2012/Caveman2Cosmos`, `To` should be `billw2012/Caveman2Cosmos`. The branches should be correct already. You can PR from any branch to any branch but normally you will want your branch to the master.
 4. Give the request a title and description.
@@ -114,8 +145,8 @@ To collaborate easily on specific features you can create branches for those fea
 
 #### The normal workflow for ongoing development (xml tweaking, new art etc.) This should match the SVN workflow almost (?) identically:
 1. Make sure you are in the dev-main branch.
-2. Pull latest
-3. Do your work
+2. Pull latest.
+3. Do your work:
     1. Committing locally regularly
     2. Pulling from dev-main regularly
 4. Resolve conflicts if they arise.
@@ -124,7 +155,7 @@ To collaborate easily on specific features you can create branches for those fea
 #### The normal workflow for a new feature or a large chunk of work (e.g. an ai improvement, a bug fix, a new building):
 1. Make sure you are in the branch you want to base your work on. This could be master or dev-main depending on if you want to keep up to date with ongoing changes or not.
 2. Pull latest.
-3. Make a new branch for your changes from your chosen base branch.
+3. Make a new branch for your changes, based on your chosen base branch.
 3. Work in the new branch:
     1. Committing locally regularly
     2. Make sure you don't go too far out of sync with master (you can see commits to master in the commit list, and how far behind your branch is).
