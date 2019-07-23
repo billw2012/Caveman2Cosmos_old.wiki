@@ -1,26 +1,31 @@
 This is written as a guide for current developers using SVN who are registered on the main git repository as collaborators. It presumes you have completed [[Developer Setup]], and will mostly focus on the GitKraken client.
-If you are not a registered collaborator on the main repository then you can either request to be one or work on a fork instead (see [[Developer Setup]]). See [[Introduction to Git]] page instead of this one if you are working with a fork.
+If you are not a registered collaborator on the main repository then you can either request to be one or work on a fork instead (see [[Collaborator Setup]]). See [[Introduction to Git]] page instead of this one if you are a contributor working with a fork.
 
-# I just did the [[Developer Setup]], what am I looking at?!
+# I just did the [[Collaborator Setup]], what am I looking at?!
 Hopefully you are looking at something like this:  
 ![image](https://user-images.githubusercontent.com/1453936/61592764-57bb8d80-abcf-11e9-93c5-8cecdcc39f2d.png)  
 
->For the full doumentation of GitKraken you can [see here](https://support.gitkraken.com/start-here/interface//). What I am attempting here is a minimal set of information to help you start working.  
+>For the full documentation of GitKraken you can [see here](https://support.gitkraken.com/start-here/interface//). What I am attempting here is a minimal set of information to help you start working.  
 
-At the top of the window you can see tabs for each repository you currently have open. In this case it is just the one we care about.
-Below the tabs you can see drop downs for changing repository and branch, followed but buttons for a few of the most commonly used git operations.
+# Quick Start
+
+WIP on the quick start
+
+# Detailed instructions
+At the top of the window you can see tabs for each repository you currently have open. In this case it is just the one we care about.  
+Below the tabs you can see drop downs for changing repository and branch, followed but buttons for a few of the most commonly used git operations.  
 On the left panel you can see details about your repository:
 * LOCAL lists the branches you have locally, some of these might be only local to you, some might match remote ones.
 * REMOTE lists the connections you have to remote repositories. In our case we only have the connection to the main repository, but you can add other repositories here as well, for instance yours or other peoples forks.
 * PULL REQUESTS lists any open pull requests that belong to you.
 * TAGS and SUBMODULES aren't important to understand now.
 
-In the middle of the window is the commit history. This will show all commits in all branches in your local repository and how they relate. Currently the list is flat and linear, however as soon as branches are introduced it will become a set of parallel forking and joining lines.
+In the middle of the window is the commit history. This will show all commits in all branches in your local repository and how they relate. You should see a few lines forking and joining. These represent various branches, when they were created and when they were merged.
 This list also shows you what commit your branches are synced to. Here you can see there is only the master branch and it is synced to the latest commit.
 
 On the right of the window is a contextual details panel. Currently it is showing details on the commit you have selected in the middle panel, it can also show your locally modified files list.
 
-# Keeping up to date!
+## Keeping up to date!
 
 To update your branch from the main repository you can:
 1. Make sure your branch is active (double click it in the LOCAL list), it should be green if it is active.
@@ -29,10 +34,10 @@ To update your branch from the main repository you can:
 Regarding conflicts, unless you are doing extensive changes conflicts are unlikely. If they do happen you will need to consult with other developers on [the forum](https://forums.civfanatics.com/forums/civ4-caveman-2-cosmos.449/) or [discord](https://discord.gg/YC6muzx).
 
 
-# I want to do something!
+## I want to do something!
 Okay lets do some things!
 
-## Making a branch.
+### Making a branch.
 
 > Wait, making a branch? I just want to do a few changes though!
 
@@ -45,7 +50,7 @@ In GitKraken making a branch can be done by clicking the Branch button on the to
 Note that you have created a *local* branch. Nobody else will see it until you Push to GitHub. You can create, use, merge and delete branches locally without ever sharing them with anyone else. Having multiple local branches is a common thing. If you want to quickly try something out you can make a branch, try out the thing (say a code change), the when you are done experimenting you commit your changes into that branch and switch back to your original one. If you like the changes you can merge them back, or just discard them and delete the branch totally. All these operations are quick and easy.
 </details>
 
-## Modifying files.
+### Modifying files.
 
 Just go ahead and modify them! Git tracks changes to files in real time. If you make a change to a file and save it, it will show up in the changed file list immediately.
 
@@ -64,14 +69,14 @@ Click the `View change` button to see the changes.
 The changed files are divided into `Unstaged Files` and `Staged Files`. Git allows you to commit changes to one part of a file without committing changes to another part of the *same file* using the staging mechanism. First you "stage" all the changes you want in your commit, then you actually commit those staged changes. This allows you to make commits that are logically coherent instead of just all the stuff you happen to have changed. In practice this won't be a regular thing, more normally different tasks are separated into separate branches, which we will cover later.
 </details>
 
-## Committing changes locally
+### Committing changes locally
 You can now click on files in the `Unstaged Files` list and see a diff view of your changes. You will note you can discard or stage individual changes within the file here. Alternatively you can just click the green `Stage all changes` button to mark all changes as ready to commit, or the individual `Stage File` button that appears next to the listed files when you mouse over them. 
 
 Once your `Staged Files` list contains the changes you want to commit you can type in a summary and optional description of your changes in the `Commit Message` area at the bottom right, and click the green `Commit changes to ...` button.
 
 Now your changes are safely committed into your current *local* branch, and should show up in the commit list in the middle of the window. You can do this multiple times, without needing to push these changes to a remote repository (e.g. your repository on GitHub). 
 
-## Pushing changes to GitHub
+### Pushing changes to GitHub
 When you want to share all your locally committed changes with other people you need to push them to a location other people can access them. As you are a collaborator, this just means pushing your branch back to the main repository:
 
 1. Click the Push button in the toolbar. You are done!  
@@ -80,7 +85,7 @@ When you want to share all your locally committed changes with other people you 
 Push sends all local commits in the currently selected branch to its matching branch in the remote repository. Files that are modified or staged but not committed are NOT sent. Other branches are NOT sent.
 </details>
 
-## Getting changes from your branches into the master branch.
+### Getting changes from your branches into the master branch.
 Next you want to get these changes into the master branch so they will be in the next release, and other people can try them out. We will do this with a GitHub feature called a pull request.
 Simply put this is you saying "take my changes from this branch and put them in that branch". 
 <details><summary>Why do this instead of just merging to master?</summary>
@@ -88,7 +93,7 @@ A pull request creates a page on github that summarizes your changes, and gives 
 Normally if a sub group wish to regularly share updates in an on going manner without going through the pull request process they will simply work on the same branch, or take merges directly from each others branches.
 </details>
 
-### Creating a pull request:
+#### Creating a pull request:
 1. Right click a local source branch for the PR and select the `Start a pull request to Caveman2Cosmos from Caveman2Cosmos/(branch)` or `Push (branch) and start a pull request` option, this will bring up the `Create Pull Request` dialog.
 3. Make sure the `From` and `To` sections are correct. `From` should be `billw2012/Caveman2Cosmos`, `To` should be `billw2012/Caveman2Cosmos`. The branches should be correct already. You can PR from any branch to any branch but normally you will want your branch to the master.
 4. Give the request a title and description.
@@ -102,14 +107,24 @@ Often referred to as a PR, it is a notification you send to a repository on GitH
 * You want to get feedback on your changes before they end up in the main branch. This is normal when you are working on features in a feature branch and you want to get someone else to review those changes before they go to the stable master branch.
 </details>
 
-## Collaboration:
+### Collaboration:
 To collaborate easily on specific features you can create branches for those features. All people working on the feature can work directly in that branch, regularly syncing it (sync is pull and push together).
 
 ## Summary
 
-The normal workflow for a new feature or a chunk of work (e.g. an ai improvement, a bug fix, a new building):
-1. Make sure you are up to date with latest changes (pull in the master branch)
-2. Make a new branch for your changes from master
+#### The normal workflow for ongoing development (xml tweaking, new art etc.) This should match the SVN workflow almost (?) identically:
+1. Make sure you are in the dev-main branch.
+2. Pull latest
+3. Do your work
+    1. Committing locally regularly
+    2. Pulling from dev-main regularly
+4. Resolve conflicts if they arise.
+5. Push your changes back to dev-main
+
+#### The normal workflow for a new feature or a large chunk of work (e.g. an ai improvement, a bug fix, a new building):
+1. Make sure you are in the branch you want to base your work on. This could be master or dev-main depending on if you want to keep up to date with ongoing changes or not.
+2. Pull latest.
+3. Make a new branch for your changes from your chosen base branch.
 3. Work in the new branch:
     1. Committing locally regularly
     2. Make sure you don't go too far out of sync with master (you can see commits to master in the commit list, and how far behind your branch is).
