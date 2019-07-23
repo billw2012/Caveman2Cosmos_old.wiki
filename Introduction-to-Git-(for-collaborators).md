@@ -10,7 +10,7 @@ Hopefully you are looking at something like this:
 # Quick Start for SVN users
 
 ### Running the mod
-If you put the repository in your Mods folder: just run the appropriate Launch batch file in the Caveman2Cosmos. If you put it somewhere else then copy it to the Mods folder and then run the batch file.
+If you put the repository in your `Mods` folder: just run the appropriate Launch batch file in the `Caveman2Cosmos` directory. If you put it somewhere else then copy it to the `Mods` folder and then run the batch file.
 
 ### Branches? Which one?
 > For normal tweaks etc. use dev-main. For longer tasks make a new branch (see below for details).  
