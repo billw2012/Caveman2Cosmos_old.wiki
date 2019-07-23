@@ -43,7 +43,8 @@ The process below should take 5 to 10 minutes (not including time downloading st
 >1. On the main screen (on the `New Tab` page) on the left there should be a button `Clone a repo`, click it.
 >2. On the dialog you should see `GitHub.com` listed as the second option in the `Clone source` list, select it.
 >3. Now you should see your repositories listed on the right under your user name, including `Caveman2Cosmos`, select it.
->4. Now choose where to clone to (a local directory you want the repository to be): click the blue `Browse` button and select a location. Note: You are selecting the *parent* directory under which the repository directory will be added. This means if you select `My Documents`, the repository will be in `My Documents\Caveman2Cosmos`. So if you want to clone directly to your `Mods` folder then just select the `Mods` folder itself, not a subdirectory.
+>4. Now choose where to clone to (a local directory you want the repository to be): click the blue `Browse` button and select a location. I would recommend you clone directly to your Mods folder for the easiest development experience.  
+>  Note: You are selecting the *parent* directory under which the repository directory will be added. This means if you select `My Documents`, the repository will be in `My Documents\Caveman2Cosmos`. So if you want to clone directly to your `Mods` folder then just select the `Mods` folder itself, not a subdirectory.
 >5. Once you selected `Where to clone to` and the `Repository to clone` as above, the green "Clone the repo!" button should become enabled. Click it!
 >6. You should see a progress bar as it clones the repository to your machine. 
 >7. Once it is done click the green "Open Now" button at the top of the window and it will take you to the repository.  
@@ -53,11 +54,7 @@ The process below should take 5 to 10 minutes (not including time downloading st
 >
 >To easily access the repository folder from GitKraken use the `File` menu >  `Open in File Manager (Alt+O)` (this tends to open the Explorer window but not switch to it automatically, so check your taskbar or Alt+Tab to it).
 
-### 6. The final step before the repository will run in game is to generate the FPK files:
->1. Run the batch file `Tools\PackFPK.bat`.
->2. It will generate the FPK files, which takes about 30 seconds on an SSD.
->3. If you want to confirm they were properly generated, check that there are a number of C2Cn.FPK (where n is a number from 0) files in the Assets directory. As of writing there are 4 of them.
->If you cloned directly into your `Mods` folder then the mod should now run, if you cloned outside your `Mods` folder you will need to copy to it. This is in process of being automated.
+>If you cloned directly into your `Mods` folder then the mod should now run, if you cloned outside your `Mods` folder you will need to copy to it.
 
 ### What next?
 See the [[Introduction to Git (for collaborators)]].
