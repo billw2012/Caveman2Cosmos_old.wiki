@@ -14,7 +14,7 @@ If you put the repository in your `Mods` folder: just run the appropriate Launch
 
 ### Branches? Which one?
 > For normal tweaks etc. use dev-main. For longer tasks make a new branch (see below for details).  
-> ![image](https://user-images.githubusercontent.com/1453936/61743376-0f49ce80-ad8d-11e9-80b8-9ff350265967.png)
+> ![checkoutbranch](https://user-images.githubusercontent.com/1453936/61749396-98b3cd80-ad9a-11e9-9baa-678754e775ad.gif)
 
 ### Updating to latest
 > Clicking the `Pull` button will update whatever branch you are in.  
